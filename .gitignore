@@ -1,0 +1,89 @@
+# =========================================================================
+# Python
+# =========================================================================
+
+# Virtual Environment - The most important one for your project!
+venv/
+env/
+.venv/
+.env/
+
+# Byte-compiled / optimized / C-extensions
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# =========================================================================
+# Node.js
+# =========================================================================
+
+# Dependencies - This folder can be huge and is installed via npm/yarn
+node_modules/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+.next/
+out/
+
+# =========================================================================
+# Environment Variables
+# =========================================================================
+
+# Contains sensitive data like API keys and database credentials.
+# NEVER commit this file.
+.env
+.env.local
+.env.*.local
+
+# =========================================================================
+# IDE & Editor Files
+# =========================================================================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains (PyCharm, IntelliJ, etc.)
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# =========================================================================
+# Operating System Files
+# =========================================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# =========================================================================
+# General Logs & Temporary Files
+# =========================================================================
+*.log
+*.tmp
+*.swp

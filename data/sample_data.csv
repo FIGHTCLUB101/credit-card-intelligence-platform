@@ -1,0 +1,6 @@
+record_id,card_type,income_mid_lakhs,age_mid,annual_fee_mid,suitability_class
+1,Premium Credit,20,35,5000,Highly_Suitable
+2,Cashback Credit,10,30,1000,Suitable
+3,Travel Credit,25,40,7000,Highly_Suitable
+4,Student Credit,3,22,0,Suitable
+5,Business Credit,35,45,10000,Highly_Suitable
